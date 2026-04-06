@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <recordLookups>
+        <name>Find_Accounts</name>
+    </recordLookups>
+    <decisions>
+        <name>Has_Open_Opportunities</name>
+    </decisions>
+    <recordUpdates>
+        <name>Update_Accounts</name>
+    </recordUpdates>
+</Flow>

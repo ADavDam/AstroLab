@@ -1,0 +1,123 @@
+[
+  {
+    "id": "ado-final-status-report-process-q1",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Is the initial submitted status officially `Under Review` or `Submitted` before later transition?",
+    "answer": "",
+    "status": "bypassed",
+    "createdAt": "2026-03-30T15:05:00.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-final-status-report-process-q2",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Does `Community Grant` move to `Under Final Review` and then `Under Review`, or is only one intermediate state intended?",
+    "answer": "",
+    "status": "bypassed",
+    "createdAt": "2026-03-30T15:05:01.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-final-status-report-process-q3",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Are all rejection emails template-driven, and who owns the templates?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-03-30T15:05:02.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-final-status-report-process-q4",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Are `Cancel Funds` and `Return Funds` invoked automatically during closeout or manually by a Fiscal user?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-03-30T15:05:03.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-final-status-report-process-q5",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Is the revision behavior in `PBI 0` part of the same release scope or a linked future enhancement?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-03-30T15:05:04.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-final-status-report-process-q6",
+    "bookletId": "ADO_Final_Status_Report_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Which object actually stores `Assigned To` at each workflow stage: the Status Report, a child approval object, or both?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-03-30T15:05:05.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-draw-adjustment-journal-entry-process-q1",
+    "bookletId": "ADO_Draw_Adjustment_Journal_Entry_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Should any extra guardrail be added to prevent leverage funds from replacing grant funds in edge cases, or is the accepted balance-calculation approach sufficient?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-04-02T17:35:00.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-draw-adjustment-journal-entry-process-q2",
+    "bookletId": "ADO_Draw_Adjustment_Journal_Entry_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "After Financial Analyst approval, should the Journal Entry stop at `Approved` inside Salesforce, or is there any downstream OAKS, IDIS, or payment-processing step that should still run?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-04-02T17:35:01.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-draw-adjustment-journal-entry-process-q3",
+    "bookletId": "ADO_Draw_Adjustment_Journal_Entry_Process_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "Does the source-selector guard need to block only when the same source is used in another open Journal Entry, or should any open Journal Entry on the same Community Grant block reuse of all sources until it is resolved?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-04-02T17:35:02.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-status-reports-epic-q1",
+    "bookletId": "ADO_Status_Reports_Epic_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "For CHIP TBRA comments, is there already an approved Status Report field for the TBRA narrative, or should the step add a dedicated new long text area field?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-04-05T23:30:00.000Z",
+    "answeredAt": ""
+  },
+  {
+    "id": "ado-status-reports-epic-q3",
+    "bookletId": "ADO_Status_Reports_Epic_Booklet.md",
+    "sectionId": "14-open-questions-and-design-assumptions",
+    "sectionTitle": "14. Open Questions and Design Assumptions",
+    "question": "For the ArcGIS update, should Salesforce stay on the current SOAP-style AddressService pattern, or does the new ArcGIS endpoint require a new REST-based client approach?",
+    "answer": "",
+    "status": "open",
+    "createdAt": "2026-04-05T23:30:02.000Z",
+    "answeredAt": ""
+  }
+]

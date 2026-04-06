@@ -1,0 +1,210 @@
+:root {
+  --paper: #0f141c;
+  --paper-edge: #1a212d;
+  --panel: rgba(19, 25, 35, 0.9);
+  --panel-elevated: rgba(25, 33, 45, 0.9);
+  --panel-strong: rgba(11, 16, 24, 0.96);
+  --panel-subtle: rgba(28, 36, 49, 0.92);
+  --panel-muted: rgba(22, 29, 40, 0.86);
+  --surface: linear-gradient(180deg, rgba(22, 28, 39, 0.98), rgba(14, 19, 28, 0.98));
+  --surface-strong: linear-gradient(180deg, rgba(19, 25, 35, 0.98), rgba(12, 17, 26, 0.98));
+  --line: rgba(118, 139, 173, 0.22);
+  --line-soft: rgba(118, 139, 173, 0.14);
+  --line-strong: rgba(118, 139, 173, 0.32);
+  --ink: #e7edf7;
+  --muted: #95a2b8;
+  --muted-strong: #c0cbdb;
+  --accent-blue: #5b8cff;
+  --accent-blue-soft: rgba(91, 140, 255, 0.18);
+  --accent-blue-strong: rgba(91, 140, 255, 0.42);
+  --accent-violet: #9a7bff;
+  --accent-violet-soft: rgba(154, 123, 255, 0.16);
+  --accent-teal: #3cb7b0;
+  --accent-teal-soft: rgba(60, 183, 176, 0.16);
+  --accent-green: #54c27a;
+  --accent-green-soft: rgba(84, 194, 122, 0.16);
+  --accent-amber: #efb15e;
+  --accent-amber-soft: rgba(239, 177, 94, 0.16);
+  --accent-soft: color-mix(in srgb, var(--accent-blue-soft) 64%, var(--accent-violet-soft));
+  --accent-strong: var(--accent-blue-strong);
+  --accent-deep: var(--accent-blue);
+  --accent-cool: var(--accent-teal);
+  --accent-cool-soft: var(--accent-teal-soft);
+  --accent-cool-strong: rgba(60, 183, 176, 0.46);
+  --link: #8cb6ff;
+  --link-hover: #b4ccff;
+  --highlight-soft: rgba(154, 123, 255, 0.14);
+  --code-bg: rgba(239, 177, 94, 0.14);
+  --code-ink: #ffd69c;
+  --blockquote-bg: rgba(30, 42, 69, 0.5);
+  --pre-bg: #0c1119;
+  --diagram-accent: #d4a35f;
+  --diagram-node-fill: rgba(24, 31, 43, 0.97);
+  --diagram-node-stroke: rgba(212, 163, 95, 0.84);
+  --diagram-text: #e7edf7;
+  --focus: rgba(91, 140, 255, 0.36);
+  --soft-shadow: 0 24px 80px rgba(0, 0, 0, 0.34);
+  --frame-line: rgba(118, 139, 173, 0.12);
+  --hero-glow:
+    radial-gradient(circle, rgba(91, 140, 255, 0.18), transparent 58%),
+    radial-gradient(circle at 32% 28%, rgba(154, 123, 255, 0.16), transparent 52%),
+    radial-gradient(circle at 68% 34%, rgba(60, 183, 176, 0.14), transparent 48%);
+  --page-bg:
+    radial-gradient(circle at top left, rgba(91, 140, 255, 0.16), transparent 24%),
+    radial-gradient(circle at top right, rgba(154, 123, 255, 0.13), transparent 22%),
+    radial-gradient(circle at 60% 0%, rgba(60, 183, 176, 0.1), transparent 18%),
+    linear-gradient(180deg, #131923 0%, var(--paper) 46%, #0a0f16 100%);
+  --mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --sans: 'Space Grotesk', 'Segoe UI', sans-serif;
+  --heading: 'Fraunces', Georgia, serif;
+
+  font: 14px/1.5 var(--sans);
+  color: var(--ink);
+  background: var(--page-bg);
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root[data-theme='light'] {
+  --paper: #ecf1f7;
+  --paper-edge: #f9fbfe;
+  --panel: rgba(249, 251, 255, 0.9);
+  --panel-elevated: rgba(255, 255, 255, 0.94);
+  --panel-strong: rgba(241, 246, 252, 0.98);
+  --panel-subtle: rgba(244, 248, 253, 0.94);
+  --panel-muted: rgba(236, 242, 249, 0.92);
+  --surface: linear-gradient(180deg, rgba(255, 255, 255, 0.98), rgba(245, 249, 254, 0.98));
+  --surface-strong: linear-gradient(180deg, rgba(250, 252, 255, 0.98), rgba(240, 245, 251, 0.98));
+  --line: rgba(110, 131, 164, 0.18);
+  --line-soft: rgba(110, 131, 164, 0.12);
+  --line-strong: rgba(110, 131, 164, 0.28);
+  --ink: #1b2230;
+  --muted: #556274;
+  --muted-strong: #364255;
+  --accent-blue: #346dff;
+  --accent-blue-soft: rgba(52, 109, 255, 0.12);
+  --accent-blue-strong: rgba(52, 109, 255, 0.26);
+  --accent-violet: #7d5df6;
+  --accent-violet-soft: rgba(125, 93, 246, 0.1);
+  --accent-teal: #1f9a92;
+  --accent-teal-soft: rgba(31, 154, 146, 0.11);
+  --accent-green: #2f9d5f;
+  --accent-green-soft: rgba(47, 157, 95, 0.12);
+  --accent-amber: #b87a26;
+  --accent-amber-soft: rgba(184, 122, 38, 0.12);
+  --accent-soft: color-mix(in srgb, var(--accent-blue-soft) 70%, var(--accent-violet-soft));
+  --accent-strong: var(--accent-blue-strong);
+  --accent-deep: var(--accent-blue);
+  --accent-cool: var(--accent-teal);
+  --accent-cool-soft: var(--accent-teal-soft);
+  --accent-cool-strong: rgba(31, 154, 146, 0.34);
+  --link: #2f63dd;
+  --link-hover: #244cb0;
+  --highlight-soft: rgba(125, 93, 246, 0.1);
+  --code-bg: rgba(184, 122, 38, 0.1);
+  --code-ink: #8a5514;
+  --blockquote-bg: rgba(52, 109, 255, 0.08);
+  --pre-bg: #edf3fa;
+  --diagram-accent: #b67b2d;
+  --diagram-node-fill: rgba(252, 254, 255, 0.98);
+  --diagram-node-stroke: rgba(182, 123, 45, 0.76);
+  --diagram-text: #1b2230;
+  --focus: rgba(52, 109, 255, 0.22);
+  --soft-shadow: 0 22px 64px rgba(33, 51, 84, 0.12);
+  --frame-line: rgba(110, 131, 164, 0.12);
+  --hero-glow:
+    radial-gradient(circle, rgba(52, 109, 255, 0.12), transparent 58%),
+    radial-gradient(circle at 34% 30%, rgba(125, 93, 246, 0.1), transparent 52%),
+    radial-gradient(circle at 68% 34%, rgba(31, 154, 146, 0.08), transparent 48%);
+  --page-bg:
+    radial-gradient(circle at top left, rgba(52, 109, 255, 0.1), transparent 24%),
+    radial-gradient(circle at top right, rgba(125, 93, 246, 0.08), transparent 22%),
+    radial-gradient(circle at 60% 0%, rgba(31, 154, 146, 0.07), transparent 18%),
+    linear-gradient(180deg, #f8fbff 0%, var(--paper) 42%, #e3eaf3 100%);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--page-bg);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-blue-soft) 85%, transparent);
+  color: var(--ink);
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 18px;
+  border: 1px solid var(--frame-line);
+  border-radius: 36px;
+  pointer-events: none;
+}
+
+#root {
+  width: min(1380px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 40px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--heading);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+h1 {
+  font-size: clamp(1.68rem, 3.1vw, 2.65rem);
+  line-height: 1.02;
+  max-width: 15ch;
+}
+
+h2 {
+  font-size: 1.42rem;
+}
+
+h3 {
+  font-size: 0.96rem;
+  margin-bottom: 10px;
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+@media (max-width: 720px) {
+  body::before {
+    inset: 10px;
+    border-radius: 24px;
+  }
+
+  #root {
+    width: min(100% - 20px, 1380px);
+    padding-top: 16px;
+  }
+}

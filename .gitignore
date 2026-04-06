@@ -1,0 +1,5 @@
+.site-state/
+.codex/
+site/.workbench-data/
+site/.env.local
+tmp-*
